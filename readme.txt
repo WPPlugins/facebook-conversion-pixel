@@ -9,7 +9,7 @@ Requires at least: 4.0
 Tested up to: 5.2.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
-Stable tag: 2.4.0
+Stable tag: trunk
 
 Facebook Pixel Management Made Easy. From Facebook retargeting to conversion tracking, this plugin includes everything you need to run successful Facebook ads.
 
@@ -138,10 +138,12 @@ Facebook Pixel - Pixel Cat will automatically detect your old settings, and will
 1. Facebook Pixel - Pixel Cat settings screen
 2. Facebook Standard Events overview
 3. Facebook Standard Events builder
-4. Facebook Pixel for WooCommerce integration
 
 
 == Changelog ==
+
+= Pixel Cat - Pixel Manager 2.4.2 =
+* Updated Icons
 
 = Facebook Pixel - Pixel Cat 2.4.0 =
 * Added integration with [Easy Pricing Tables](https://wordpress.org/plugins/easy-pricing-tables/)

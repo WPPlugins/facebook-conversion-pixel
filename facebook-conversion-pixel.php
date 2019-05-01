@@ -8,7 +8,7 @@
 	Author: Fatcat Apps
 	Author URI: https://fatcatapps.com/
 	License: GPLv2
-	Version: 2.4.0
+	Version: 2.4.2
 */
 
 
@@ -71,7 +71,7 @@ if ( !$upgraded && $has_legacy_save ) {
 	
 	//DEFINE SOME USEFUL CONSTANTS
 	define( 'FCA_PC_DEBUG', FALSE );
-	define( 'FCA_PC_PLUGIN_VER', '2.4.0' );
+	define( 'FCA_PC_PLUGIN_VER', '2.4.2' );
 	define( 'FCA_PC_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 	define( 'FCA_PC_PLUGINS_URL', plugins_url( '', __FILE__ ) );
 	define( 'FCA_PC_PLUGINS_BASENAME', plugin_basename(__FILE__) );

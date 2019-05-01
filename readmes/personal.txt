@@ -5,10 +5,10 @@ Tags: facebook pixel, facebook conversion pixel, custom audiences, facebook pixe
 Author URI: https://fatcatapps.com/
 Plugin URI: https://fatcatapps.com/
 Requires at least: 4.0
-Tested up to: 4.9.4
+Tested up to: 5.2.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
-Stable tag: 2.4.0
+Stable tag: 2.4.2
 
 Facebook Pixel Management Made Easy. Set Up Facebook Pixel Events, Track Conversions & Build Custom Audiences With This Facebook Pixel WordPress Plugin.
 
@@ -87,6 +87,9 @@ Your Facebook Pixel ID is located on the right hand side of this screen.
 1. Pixel Cat - Facebook Pixel Manager settings screen
 
 == Changelog ==
+
+= Pixel Cat: Personal 2.4.2 =
+* Updated Icons
 
 = Pixel Cat: Personal 2.4.0 =
 * Added Google AMP support setting

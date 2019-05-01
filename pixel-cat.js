@@ -184,10 +184,11 @@ jQuery( document ).ready(function($) {
 	}
 	
 	//WOO INTEGRATION
-	if ( typeof fcaPcWooAddToCart !== 'undefined' ) {
-		fb_api_call( 'track', 'AddToCart', fcaPcWooAddToCart )
+	if ( get_cookie( 'fca_pc_woo_add_to_cart' ) ) {
+		fb_api_call( 'track', 'AddToCart', JSON.parse( decodeURIComponent ( get_cookie( 'fca_pc_woo_add_to_cart' ).replace(/\+/g, '%20') ) ) )
+		set_cookie( 'fca_pc_woo_add_to_cart', '' )
 	}
-	
+		
 	if ( typeof fcaPcWooCheckoutCart !== 'undefined' ) {
 		fb_api_call( 'track', 'InitiateCheckout', fcaPcWooCheckoutCart)
 		
