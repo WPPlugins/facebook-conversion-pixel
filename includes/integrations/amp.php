@@ -3,16 +3,12 @@
 function fca_pc_amp_integration() {
 	
 	$options = get_option( 'fca_pc', array() );
-	$pixel = empty ( $options['id'] ) ? '' : $options['id'];
-	
-	if ( $pixel ) {
-		echo "<amp-pixel src='https://www.facebook.com/tr?id=$pixel&ev=PageView&noscript=1' layout='nodisplay'></amp-pixel>";
-	}
-			
-	if ( isset( $options['ids'] ) && is_array( $options['ids'] ) ) {
-		forEach ( $options['ids'] as $pixel ) {
-			echo "<amp-pixel src='https://www.facebook.com/tr?id=$pixel&ev=PageView&noscript=1' layout='nodisplay'></amp-pixel>";
-		}
+	$pixels = empty( $options['pixels'] ) ? fca_pc_check_old_pixel( $options ) : $options['pixels'];
+
+	forEach ( $pixels as $pixel ) {
+		$pixel = json_decode( stripslashes_deep( $pixel ), TRUE );
+		$pixel_id = fca_pc_clean_pixel_id( $pixel['pixel'] );
+		echo "<amp-pixel src='https://www.facebook.com/tr?id=$pixel_id&ev=PageView&noscript=1' layout='nodisplay'></amp-pixel>";
 	}
 	
 }

@@ -1,33 +1,35 @@
-=== Pixel Cat - Pixel Manager ===
+=== Pixel Cat - Conversion Pixel Manager ===
 
 Contributors: fatcatapps, davidhme, ryannovotny, facebookpixel
 Donate link: https://fatcatapps.com/pixelcat
-Tags: facebook pixel, facebook conversion pixel, facebook pixel events, facebook standard events, facebook retargeting, facebook custom audiences, standard events, WooCommerce, easy digital downloads, Facebook Pixel woocommerce, facebook pixel easy digital downloads
-Author URI: https://fatcatapps.com/
+Tags: meta pixel, facebook pixel, conversions API, custom audiences, CAPI
 Plugin URI: https://fatcatapps.com/
 Requires at least: 4.0
-Tested up to: 5.2.0
+Tested up to: 7.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
-Stable tag: trunk
+Stable tag: 3.4.0
 
-Facebook Pixel Management Made Easy. From Facebook retargeting to conversion tracking, this plugin includes everything you need to run successful Facebook ads.
+Add Meta & Facebook Pixel, Google Analytics (GA4) and any header script to your site. Everything you need to track users, ads, events & conversions.
 
 == Description ==
 
 = Facebook Pixel For WordPress Made Easy =
 
-Facebook Pixel - Pixel Cat (formerly known as "Facebook Conversion Pixel") lets you add a Facebook Pixel to your site in a matter of minutes.
-From Facebook Retargeting to conversion tracking, this free plugin makes setting up your Facebook Pixel a breeze.
+Pixel Cat - Conversion Pixel Manager (formerly known as "Facebook Conversion Pixel") lets you add a Facebook(Meta) Pixel and Conversions API or Google Analytics Pixel to your site in a matter of minutes.
+From Facebook Retargeting to conversion tracking, this free plugin makes setting up your Facebook and Google Analytics Pixel a breeze.
 
 = Run Better Facebook Ad Campaigns =
-Using Pixel Cat, you can track Facebook Conversions and build powerful retargeting audiences.
+Using Pixel Cat, you can track Facebook and Google Conversions and build powerful retargeting audiences.
 
 = Track Facebook Conversions =
-Send conversion events (including the exact amount and currency) to Facebook, so you can track, improve and *automatically optimize your ad campaigns*.
+Send conversion events (including the exact amount and currency) to Facebook to Google, so you can track, improve and *automatically optimize your ad campaigns*.
 
 = Build Powerful Retargeting Audiences =
-Pixel Cat lets you send granular events (blog posts read, products viewed, …) to Facebook, so you can build insanely effective retargeting audiences.
+Pixel Cat lets you send granular events (blog posts read, products viewed, …) to Facebook and Google, so you can build insanely effective retargeting audiences.
+
+= Conversions API =
+Pixel Cat has a quick and easy Conversions API that will have you running server side tracking in no time.
 
 
 > Upgrading from the Old Facebook Conversion pixel?
@@ -39,7 +41,7 @@ Pixel Cat lets you send granular events (blog posts read, products viewed, …) 
 
 
 = How Pixel Cat helps you run better ads =
-Our Facebook Pixel manager - Pixel Cat - comes with *everything you need to run successful Facebook ads*. This plugin lets you easily add the new Facebook Pixel to your WordPress site with ease, so you can track conversions and create retargeting audiences.
+Our Facebook Pixel manager - Pixel Cat - comes with *everything you need to run successful Facebook and Google ads*. This plugin lets you easily add the new Facebook Pixel, Conversions API or Google Analytics Pixel to your WordPress site with ease, so you can track conversions and create retargeting audiences.
 
 
 [>> For more details & screnshots, head over to our website <<](https://fatcatapps.com/pixelcat/)
@@ -52,7 +54,7 @@ Our Facebook Pixel manager - Pixel Cat - comes with *everything you need to run 
 * *Search event*. Automatically track searches on your WordPress site.
 * *Exclude Team Members*. Make sure you don’t pollute your Pixel data by excluding members of your team. You can exclude specific WordPress user levels, such as Admins, Editors & Contributors.
 * *No Coding Required*. Our 1-click setup takes the pain out of setting up the Facebook Pixel for WordPress, no coding required.
-* *Completely Free*. Pixel Cat Lite is completely free, and includes everything you need to get started with the Facebook Pixel. Experienced advertiser? We also offer a [powerful paid version](https://fatcatapps.com/pixelcat/premium/) that will help you boost your Ad ROI.
+* *Completely Free*. Pixel Cat Lite is completely free, and includes everything you need to get started with the Facebook and Google Analytics Pixel. Experienced advertiser? We also offer a [powerful paid version](https://fatcatapps.com/pixelcat/premium/) that will help you boost your Ad ROI.
 
 
 [>> For more details & screnshots, head over to our website <<](https://fatcatapps.com/pixelcat/)
@@ -75,7 +77,7 @@ Dynamic Events – a key part of many advanced Facebook marketer’s toolkits �
 
 [>> Learn more about Pixel Cat Premium here <<](https://fatcatapps.com/pixelcat/premium/) 
 
-= Why use Facebook Pixel - Pixel Cat? =
+= Why use Pixel Cat - Conversion Pixel Manager? =
 
 There are multiple ways to add a Facebook Pixel to your WordPress site.
 
@@ -96,15 +98,15 @@ And, most importantly: with Pixel Cat you can set up Facebook Pixel standard eve
 
 The bottom line is that Pixel Cat is the best way to add a Facebook Pixel to your WordPress site.
 
-= Does Facebook Pixel - Pixel Cat support the new Facebook Pixel? =
+= Does Pixel Cat - Conversion Pixel Manager support the new Facebook Pixel? =
 Yes. Pixel Cat is built from the ground up to support the new Facebook Pixel.
 
-If you're currently using v1.3.5, or later, for the old deprecated Facebook Pixel, and would like to continue doing so, no worries. Facebook Pixel - Pixel Cat will automatically detect your old settings, and will let you continue using the old version of the plugin for this purpose. You can then upgrade to the new pixel at any time.
+If you're currently using v1.3.5, or later, for the old deprecated Facebook Pixel, and would like to continue doing so, no worries. Pixel Cat - Conversion Pixel Manager will automatically detect your old settings, and will let you continue using the old version of the plugin for this purpose. You can then upgrade to the new pixel at any time.
 
 = Can I hide my Facebook Pixel form logged in users? =
 Yes. You can hide your Facebook Pixels from logged in users by going to Settings -> Facebook Pixel Manager.
 
-= Is Facebook Pixel - Pixel Cat easy to translate? =
+= Is Pixel Cat - Conversion Pixel Manager easy to translate? =
 Yes. Pixel Cat - Facebook Pixel Cat is fully translateable. Please let us know if you're interested in contributing.
 
 = Do you integrate with WooCommerce =
@@ -117,14 +119,20 @@ Please read this guide: [Facebook Pixel WordPress Installation & Best Practices:
 
 == Installation ==
 
-1. Upload the Facebook Pixel - Pixel Cat plugin file (`facebook-conversion-pixel.zip`) to the `/wp-content/plugins/` directory
+1. Upload the Pixel Cat - Conversion Pixel Manager plugin file (`facebook-conversion-pixel.zip`) to the `/wp-content/plugins/` directory
 2. Activate the plugin through the 'Plugins' menu in WordPress
 3a. If upgrading from the v1.3.4 Go to Settings -> Facebook Pixel Manager to configure your Facebook Pixel
 
 == Frequently Asked Questions ==
 
 = How to get started? =
-After installing this plugin, simply go to Settings -> Facebook Pixel Manager and add your Facebook Pixel ID. Or, [view a quick-start guide here](https://fatcatapps.com/pixel-cat-quick-start/).
+After installing this plugin, simply go to Pixel Cat in your WP Admin and add your Facebook Pixel ID. Or, [view a quick-start guide here](https://fatcatapps.com/pixel-cat-quick-start/).
+
+= Does Pixel Cat integrate with Conversions API =
+Yes, you can add your Conversions API and Pixel together using Pixel Cat.
+
+= Can I add a Google Analytics code using Pixel Cat? =
+Yes, you can add both GA3 and GA4 analytics codes.
 
 = What is my Facebook Pixel ID? =
 You can find the Pixel ID in the Ads Manager here: https://www.facebook.com/ads/manager/pixel/facebook_pixel
@@ -132,84 +140,215 @@ You can find the Pixel ID in the Ads Manager here: https://www.facebook.com/ads/
 Your Facebook Pixel ID is located on the right hand side of this screen.
 
 = What if I was using v1.3.5 for the old Facebook Pixel? =
-Facebook Pixel - Pixel Cat will automatically detect your old settings, and will let you continue using the old version of the plugin for this purpose. You can then upgrade to the new pixel at any time.
+Pixel Cat - Conversion Pixel Manager will automatically detect your old settings, and will let you continue using the old version of the plugin for this purpose. You can then upgrade to the new pixel at any time.
 
 == Screenshots ==
-1. Facebook Pixel - Pixel Cat settings screen
-2. Facebook Standard Events overview
+1. Pixel Cat Settings Screen
 3. Facebook Standard Events builder
+2. WooCommerce integration
+4. Easy Digital Downloads integration
 
 
 == Changelog ==
 
-= Pixel Cat - Pixel Manager 2.4.2 =
-* Updated Icons
+= Pixel Cat: Conversion Pixel Manager 3.4.0 =
+* Fixed/improve UI for WordPress 7.0 admin changes
+* Tested up to WordPress 7.0
 
-= Facebook Pixel - Pixel Cat 2.4.0 =
+= Pixel Cat: Conversion Pixel Manager 3.3.0 =
+* Added feature to automatically enable ecommerce (WooCommerce/Easy Digital Downloads) support when adding/unpausing a pixel
+
+= Pixel Cat: Conversion Pixel Manager 3.2.0 =
+* Added TikTok Event API support 
+* Fix/improve Facebook advanced matching behavior for logged out users
+* Fix/improve Facebook click ID behavior on initial load
+
+= Pixel Cat: Conversion Pixel Manager 3.1.1 =
+* Added Facebook Click ID parameter
+* Small UI updates
+
+= Pixel Cat: Conversion Pixel Manager 3.1.0 =
+* Added additional Facebook (Meta) Standard Events: Contact, CustomizeProduct, Donate, FindLocation, Schedule, StartTrial, SubmitApplication, Subscribe
+* Added Exact URL Match trigger
+* Tested up to WordPress 6.8
+
+= Pixel Cat: Conversion Pixel Manager 3.0.7 =
+* Fix Quiz Cat integration - QuizCompletion event not firing as expected
+* Fix log Undefined array key "search_integration" reported
+* Tested up to WordPress 6.7
+
+= Pixel Cat: Conversion Pixel Manager 3.0.6 =
+* Fix possible XSS vector reported.
+* Tested up to WordPress 6.6
+
+= Pixel Cat: Conversion Pixel Manager 3.0.5 =
+* Fix TikTok eCommerce toggles appearing active without TikTok pixel being installed
+* Tested up to WordPress 6.5
+
+= Pixel Cat: Conversion Pixel Manager 3.0.4 =
+* Fix possible value overwrite bug with WooCommerce + Google Analytics
+* Fix default Facebook (Meta) pageview not firing w/o Conversions API being used
+* Tested up to WordPress 6.4.3
+
+= Pixel Cat: Conversion Pixel Manager 3.0.3 =
+* Fix PageView event for Facebook (Meta) pixel not firing
+
+= Pixel Cat: Conversion Pixel Manager 3.0.2 =
+* Fix Error - Call to undefined function is_plugin_active reported by some users
+
+= Pixel Cat: Conversion Pixel Manager 3.0.1 =
+* Added WooCommerce ajax add to cart support for all pixel types
+* Added compatibility with Easy Digital Downloads Pro
+* Improved Facebook (Meta) Conversions API support 
+* Improved Facebook (Meta) Advanced Matching support 
+* Bug fixes & improvements
+
+= Pixel Cat: Conversion Pixel Manager 3.0.0 =
+* Added custom script option
+* UI Improvements
+* Bug fixes
+
+= Pixel Cat: Conversion Pixel Manager 2.6.8 =
+* Fixed custom event not showing in event type dropdown
+
+= Pixel Cat: Conversion Pixel Manager 2.6.7 =
+* Improved onboarding
+* Improved Pixel ID validation
+* Added support for Google Analytics (GA3 & GA4)
+* UI Improvements
+
+= Pixel Cat: Conversion Pixel Manager 2.6.6 =
+* Added external_id to pixel
+* Updated WooCommerce event order function to prevent error (premium)
+* Added info to product identifier setting in editor (premium)
+* Added fallback server language
+* Tested with WordPress 5.9.1
+
+= Pixel Cat: Conversion Pixel Manager 2.6.5 =
+* Small changes to the editor page
+* Tested with WordPress 5.9
+
+= Pixel Cat: Conversion Pixel Manager 2.6.4 =
+* Code fixes on editor page & premium integrations
+* Clean up translation functions
+* Editor UI updates
+
+= Pixel Cat: Conversion Pixel Manager 2.6.3 =
+* Remove deprecated pixel files from this version
+* More plugin security updates
+* Tested with WordPress 5.8.2
+
+= Pixel Cat: Conversion Pixel Manager 2.6.2 =
+* Strengthen plugin security
+
+= Pixel Cat: Conversion Pixel Manager 2.6.1 =
+* Fixed bug initializing Conversions Pixels in Pixel Cat Lite
+
+= Pixel Cat: Conversion Pixel Manager 2.6.0 =
+* Added Facebook Conversions API option
+* Added functionality for Ajax add to cart
+* Admin UI overhaul
+* Added Easy Pricing Tables 3 support
+* Added instructions to see if your pixel is working correctly
+* Fixed tax issue for Purchase event
+* Fixed Youtube video event tracking
+* Updated feedback form
+* Tested up to WordPress 5.8.1
+
+= Pixel Cat: Conversion Pixel Manager 2.5.6 =
+* Updated feedback form
+* Tested up to WordPress 5.6.2
+
+= Pixel Cat: Conversion Pixel Manager 2.5.5 =
+* Removed unused button in Pixel Cat Lite
+* Tested up to WordPress 5.6
+
+= Pixel Cat: Conversion Pixel Manager 2.5.4 =
+* Added toggle to turn off variations for big feeds
+* Tested up to WordPress 5.5
+
+= Pixel Cat: Conversion Pixel Manager 2.5.3 =
+* Fixed WooCommerce integration issue
+* Tested up to WordPress 5.4.2
+
+= Pixel Cat: Conversion Pixel Manager 2.5.2 =
+* Fixed missing image
+* Tested up to WordPress 5.4.1
+
+= Pixel Cat - Conversion Pixel Manager 2.5.1 =
+* Add new screenshots
+* UI updates
+
+= Pixel Cat - Conversion Pixel Manager 2.5.0 =
+* Added WooCommerce & Easy Digital Downloads integrations
+* Fix search event not turning off
+* Tested up to WP 5.4.0
+
+= Pixel Cat - Conversion Pixel Manager 2.4.0 =
 * Added integration with [Easy Pricing Tables](https://wordpress.org/plugins/easy-pricing-tables/)
 * Added integration with [Optin Cat](https://wordpress.org/plugins/mailchimp-wp/)
 * Added integration with [Landing Page Cat](https://wordpress.org/plugins/landing-page-cat/)
 * UI update - integrations & settings are different tabs
 
-= Facebook Pixel - Pixel Cat 2.3.1 =
+= Pixel Cat - Conversion Pixel Manager 2.3.1 =
 * Fix reported error "Can't use function return value in write context"
 
-= Facebook Pixel - Pixel Cat 2.3.0 =
+= Pixel Cat - Conversion Pixel Manager 2.3.0 =
 * Tested up to WP 4.9.2
 * Added ability to pause events
 
-= Facebook Pixel - Pixel Cat 2.2.3 =
+= Pixel Cat - Conversion Pixel Manager 2.2.3 =
 * Tested up to WordPress 4.9.1
 
-= Facebook Pixel - Pixel Cat 2.2.2 =
+= Pixel Cat - Conversion Pixel Manager 2.2.2 =
 * Improved editor navigation warning
 
-= Facebook Pixel - Pixel Cat 2.2.1 =
+= Pixel Cat - Conversion Pixel Manager 2.2.1 =
 * Added new settings tab
 * Moved events table to main tab
 * Improved various texts and tooltips
 
-= Facebook Pixel - Pixel Cat 2.2.0 =
+= Pixel Cat - Conversion Pixel Manager 2.2.0 =
 * Added support link in plugins page
 * Added WordPress/PHP filter for custom post types - fca_pc_custom_post_support
 * Fixed Quiz Cat integration only available for premium levels
 * Changed default exclusion from Admin & Editor to no default exclusion 
 
-= Facebook Pixel - Pixel Cat 2.1.0 =
+= Pixel Cat - Conversion Pixel Manager 2.1.0 =
 * Add all Facebook standard events ( Purchase, AddToCart, AddToWishlist, InitiateCheckout, AddPaymentInfo, CompleteRegistration )
 * Improved help text and upgrade information
 
-= Facebook Pixel - Pixel Cat 2.0.1 =
+= Pixel Cat - Conversion Pixel Manager 2.0.1 =
 * Fix issue with upgrade / downgrade redirect
 
-= Facebook Pixel - Pixel Cat 2.0.0 =
+= Pixel Cat - Conversion Pixel Manager 2.0.0 =
 * Merged with Pixel Cat
 * Add support for new Facebook pixel format and events
 * Added ability to downgrade to old pixel
 
-= Facebook Pixel - Pixel Cat 1.3.4 =
+= Pixel Cat - Conversion Pixel Manager 1.3.4 =
 * Fixed bug related to this plugin interfering with further admin ajax requests
 
-= Facebook Pixel - Pixel Cat 1.3.3 =
+= Pixel Cat - Conversion Pixel Manager 1.3.3 =
 * Fixed bug related to this plugin interfering with admin ajax requests
 
-= Facebook Pixel - Pixel Cat 1.3.2 =
+= Pixel Cat - Conversion Pixel Manager 1.3.2 =
 * Internationalized text strings for translation
 * Heightened security related to when conversion pixel code is output to the page
 * Made it so that only administrators can modify plugin settings
 
-= Facebook Pixel - Pixel Cat 1.3.1 =
+= Pixel Cat - Conversion Pixel Manager 1.3.1 =
 * converted special HTML entities in database back to characters before output
 
-= Facebook Pixel - Pixel Cat 1.3.0 =
+= Pixel Cat - Conversion Pixel Manager 1.3.0 =
 * Updated CMB2 to latest version, cleaned up code in main plugin file, avoiding a potential php warning
 
-= Facebook Pixel - Pixel Cat 1.2.0 =
+= Pixel Cat - Conversion Pixel Manager 1.2.0 =
 * Updated plugin to use new CMB2 version of Custom Metaboxes and Fields library
 
-= Facebook Pixel - Pixel Cat 1.1.0 =
+= Pixel Cat - Conversion Pixel Manager 1.1.0 =
 * Changed plugin so that the conversion pixel field does not appear on newly added post types until the user chooses to enable the plugin for them.
 * Excluded Revision and Navigation Menu post types from the plugin options page
 
-= Facebook Pixel - Pixel Cat 1.0.0 =
-* Initial release of Facebook Pixel - Pixel Cat.
+= Pixel Cat - Conversion Pixel Manager 1.0.0 =
+* Initial release of Pixel Cat - Conversion Pixel Manager.
